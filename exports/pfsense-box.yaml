@@ -1,0 +1,27 @@
+zabbix_export:
+  version: '7.0'
+  hosts:
+    - host: pfsense-box
+      name: pfsense-box
+      description: 'pfSense CE 2.7.2 monitored via SNMP v2c'
+      status: ENABLED
+      interfaces:
+        - type: SNMP
+          main: 'YES'
+          useip: 'YES'
+          ip: 192.168.1.1
+          dns: ''
+          port: '161'
+          details:
+            version: 2
+            community: public
+      groups:
+        - name: 'Network devices'
+      templates:
+        - name: 'Template PFSense by SNMP'
+      macros:
+        - macro: '{$SNMP_COMMUNITY}'
+          value: public
+        - macro: '{$PFSENSE.LAN.IP}'
+          value: 192.168.1.1
+      inventory_mode: AUTOMATIC

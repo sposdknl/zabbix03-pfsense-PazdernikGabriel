@@ -1,0 +1,45 @@
+# Vagrant
+.vagrant/
+*.box
+
+# VirtualBox
+*.vbox
+*.vbox-prev
+*.vmdk
+*.vdi
+*.ovf
+*.ova
+
+# SSH keys (private)
+*.pem
+*.key
+id_rsa
+id_ed25519
+!*.pub
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*.env
+
+# Editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ansible
+*.retry
+
+# Sensitive config files
+secrets.yml
+vault.yml

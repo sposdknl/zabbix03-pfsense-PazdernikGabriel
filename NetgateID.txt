@@ -1,0 +1,6 @@
+# Netgate Device ID
+# Find this on the pfSense main dashboard page after login.
+# Example: Netgate Device ID: 57aedd694474c9c3a678
+#
+# Replace the line below with your actual NID:
+Netgate Device ID: REPLACE_WITH_YOUR_NID
